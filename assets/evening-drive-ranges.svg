@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 344" width="820" height="344" role="img" aria-labelledby="title description">
+<title id="title">Weekday driving estimates for a 5 p.m. departure</title>
+<desc id="description">Driving ranges in minutes from Sunnyvale and Fremont. Mansion Grove: 16–45 and 12–28. Epic: 20–55 and 10–16. Baypointe: 22–55 and 12–24. The Crossing: 28–80 from Sunnyvale, with Fremont unchecked. Target: 35 minutes.</desc>
+<rect x="0.5" y="0.5" width="819" height="343" rx="12" fill="#fff" stroke="#d0d7de"/>
+<g font-family="system-ui, sans-serif" fill="#1f2328" font-size="14">
+<path d="M20 26h19" stroke="#174d86" stroke-width="5" stroke-linecap="round"/>
+<text x="47" y="31" >From Sunnyvale</text>
+<path d="M193 26h19" stroke="#08715f" stroke-width="5" stroke-linecap="round"/>
+<text x="220" y="31" >From Fremont</text>
+<path d="M409.0 64V292" stroke="#57606a" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="409.0" y="55" text-anchor="middle" font-size="13" fill="#424a53">35 min target</text>
+<text x="20" y="97" font-weight="650">Mansion Grove</text>
+<path d="M283.6 82H475.0 M283.6 78V86 M475.0 78V86" stroke="#174d86" stroke-width="3" stroke-linecap="round"/>
+<text x="484.0" y="87" fill="#174d86" font-weight="600">16–45</text>
+<path d="M257.2 104H362.8 M257.2 100V108 M362.8 100V108" stroke="#08715f" stroke-width="3" stroke-linecap="round"/>
+<text x="371.8" y="109" fill="#08715f" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="3">12–28</text>
+<text x="20" y="156" font-weight="650">Epic</text>
+<path d="M310.0 141H541.0 M310.0 137V145 M541.0 137V145" stroke="#174d86" stroke-width="3" stroke-linecap="round"/>
+<text x="550.0" y="146" fill="#174d86" font-weight="600">20–55</text>
+<path d="M244.0 163H283.6 M244.0 159V167 M283.6 159V167" stroke="#08715f" stroke-width="3" stroke-linecap="round"/>
+<text x="292.6" y="168" fill="#08715f" font-weight="600">10–16</text>
+<text x="20" y="215" font-weight="650">Baypointe</text>
+<path d="M323.2 200H541.0 M323.2 196V204 M541.0 196V204" stroke="#174d86" stroke-width="3" stroke-linecap="round"/>
+<text x="550.0" y="205" fill="#174d86" font-weight="600">22–55</text>
+<path d="M257.2 222H336.4 M257.2 218V226 M336.4 218V226" stroke="#08715f" stroke-width="3" stroke-linecap="round"/>
+<text x="345.4" y="227" fill="#08715f" font-weight="600">12–24</text>
+<text x="20" y="274" font-weight="650">The Crossing</text>
+<path d="M362.8 259H706.0 M362.8 255V263 M706.0 255V263" stroke="#174d86" stroke-width="3" stroke-linecap="round"/>
+<text x="715.0" y="264" fill="#174d86" font-weight="600">28–80</text>
+<text x="183" y="286" font-size="13" fill="#57606a">Fremont unchecked</text>
+<path d="M178 298H706.0" stroke="#8c959f"/>
+<path d="M178.0 298v5" stroke="#8c959f"/>
+<text x="178.0" y="320" text-anchor="middle" font-size="13" fill="#424a53">0</text>
+<path d="M244.0 298v5" stroke="#8c959f"/>
+<text x="244.0" y="320" text-anchor="middle" font-size="13" fill="#424a53">10</text>
+<path d="M310.0 298v5" stroke="#8c959f"/>
+<text x="310.0" y="320" text-anchor="middle" font-size="13" fill="#424a53">20</text>
+<path d="M376.0 298v5" stroke="#8c959f"/>
+<text x="376.0" y="320" text-anchor="middle" font-size="13" fill="#424a53">30</text>
+<path d="M442.0 298v5" stroke="#8c959f"/>
+<text x="442.0" y="320" text-anchor="middle" font-size="13" fill="#424a53">40</text>
+<path d="M508.0 298v5" stroke="#8c959f"/>
+<text x="508.0" y="320" text-anchor="middle" font-size="13" fill="#424a53">50</text>
+<path d="M574.0 298v5" stroke="#8c959f"/>
+<text x="574.0" y="320" text-anchor="middle" font-size="13" fill="#424a53">60</text>
+<path d="M640.0 298v5" stroke="#8c959f"/>
+<text x="640.0" y="320" text-anchor="middle" font-size="13" fill="#424a53">70</text>
+<path d="M706.0 298v5" stroke="#8c959f"/>
+<text x="706.0" y="320" text-anchor="middle" font-size="13" fill="#424a53">80</text>
+<text x="729.0" y="320" font-size="13" fill="#424a53">min</text>
+</g>
+</svg>

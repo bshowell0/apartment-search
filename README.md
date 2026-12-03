@@ -13,6 +13,12 @@ A shortlist for two renters commuting to Sunnyvale and Fremont. The target is a 
 
 > **Budget check:** The $4,000 target includes rent, two-car parking, mandatory fees, and utilities. The table uses advertised prices from the Dec 3 snapshot. Six-month January quotes are still pending.
 
+## The 5 p.m. drive home
+
+![Weekday Google Maps drive-time ranges from Sunnyvale and Fremont, with a 35-minute target. Mansion Grove has the shortest high-end estimate from Sunnyvale among the locations checked.](assets/evening-drive-ranges.svg)
+
+The bars show estimated ranges. Baypointe is a proxy for The Verdant and North Park. See the [traffic analysis](traffic-analysis.md) for the morning drives and the exact figures.
+
 ## If the shortlist doesn’t work out
 
 - **Want to look closer to Sunnyvale?** **The Arches** is the next commute to check. It may shorten the Sunnyvale drive and lengthen the Fremont drive.
