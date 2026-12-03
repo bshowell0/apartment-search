@@ -1,10 +1,10 @@
 # Apartment comparison for January 2027
 
-Updated December 3, 2026. Target a six-month lease beginning January 1–3, before the Fremont job starts January 4. The current lease tentatively ends January 23, so that start window creates about three weeks of overlap. The budget is $4,000/month combined including two practical parking spaces, mandatory fees and utilities. Prefer two bedrooms, two bathrooms and in-unit laundry. A shared bathroom is workable for a good enough deal.
+Listings checked December 3, 2026. The target is a six-month lease starting January 1–3, 2027 at about $4,000/month combined including parking for two cars, mandatory fees, and utilities. Two bedrooms are required. Two bathrooms and in-unit laundry are preferred.
 
-## First quotes to compare
+## Units, prices, and lease terms
 
-**Shasta D3-E, Epic Legend #1-258, and 430 Oak Grove #446** are the three I’d check first. Shasta has the lowest advertised 2-bed/2-bath rent among the options whose listings explicitly give a six-month term range. Epic has a late December opening and an assigned tandem space. Oak Grove is the furnished Rivermark option I’d price first for a better shot at balancing the drives. None has a verified January six-month all-in quote.
+Availability is the earliest advertised opening. January start dates and six-month all-in prices are pending. See the [shortlist](README.md) for the top picks.
 
 | Property and unit | Layout | Advertised monthly price and opening | Six-month lease, laundry and parking |
 | --- | --- | --- | --- |
@@ -19,19 +19,4 @@ Updated December 3, 2026. Target a six-month lease beginning January 1–3, befo
 | 1570 Vista Club Cir #514, Bella Vista | 2 bed / 2 bath, 1,012 sq ft | Blueground showed early December availability. Syndicated one-year example $4,070. | Furnished, in-unit laundry. The supplied Apartments.com link redirected on a live open. Exact six-month price, dates and two-car cost need a direct quote. [Blueground](https://www.theblueground.com/p/furnished-apartments/sfo-514) · [Availability](https://www.theblueground.com/m/furnished-apartments/santa-clara-ca-usa) · [Syndicated pricing](https://www.zumper.com/apartments-for-rent/santa-clara-ca/rivermark-of-santa-clara) |
 | 600 Park View Dr #1977, Mansion Grove | 2 bed / 2 bath, 950 sq ft | $4,000 for a Dec 1 stay of 4 months and 25 days. Listing cites $4,110 for one year. | Furnished Blueground, 1–12 months, in-unit laundry, second-floor walk-up. Paid parking subject to availability. Same commute area as Oak Grove, with less budget room at the advertised rates. [Listing](https://www.apartments.com/600-park-view-dr-santa-clara-ca-unit-go-fl2-id1977/dej8x6j/) |
 
-Availability is the earliest advertised opening. Start date, duration, payment schedule and fees can change the quote. For Blueground, compare the **six-month total divided by six**, including required fees, utilities and parking for both cars. A Jan 2 start means pricing a July 2 departure and checking how the provider handles checkout dates. [Blueground pricing](https://www.theblueground.com/apartments-pricing)
-
-## Commute comparison
-
-Baypointe is the one route-specific comparison from Google Maps, using the station as a proxy. The other figures are deliberately broad geographic estimates for a one-way commute around work hours. They pool likely morning and evening conditions, and actual traffic can run outside them. Use them to choose which routes to check first.
-
-| Location | Sunnyvale office | Fremont office | Transit backup to Sunnyvale |
-| --- | --- | --- | --- |
-| Baypointe, The Verdant and nearby North Park | **14–35 min AM, 22–55 min PM** from Baypointe | **9–18 min AM, 12–24 min PM** from Baypointe | About 5 minutes to Baypointe from The Verdant or 7 from North Park. Orange to Mountain View, then Caltrain. Roughly an hour with the transfer and walks. |
-| Milpitas Transit Center, The Crossing | ~25–60 min | ~15–35 min | About 4 minutes to Milpitas light rail. Same rail route as Baypointe with ~9 more minutes aboard in the morning. |
-| North Sunnyvale, The Arches | ~10–25 min | ~20–45 min | Vienna is about 1.3 miles away. Check local bus options for the Sunnyvale commute. |
-| Rivermark / Agnew, both Mansion Grove listings and Bella Vista | ~15–35 min | ~15–40 min | About a mile or more to nearby platforms for the Mansion Grove listings. Station access varies by building. Compare a bus connection or a Caltrain park-and-ride as a backup. |
-| River Oaks Parkway, Epic | ~20–50 min | ~15–35 min | Bonaventura about 1.1 miles away. Light rail via Tasman would add a transfer on the way to Mountain View. |
-| Metro/Airport, Century Towers | ~20–45 min | ~20–45 min | About 4 minutes to Metro/Airport. Light rail via Tasman would add a transfer on the way to Mountain View. |
-
-Rivermark is the first commute check I’d run after Baypointe, with The Arches as the stronger test of a westward move. Epic and Shasta are the price and parking comparisons. The 5 p.m. Sunnyvale drive home is the swing route. Compare both commutes at the usual times before using a more flexible departure as a tie-breaker. [VTA Orange Line](https://www.vta.gov/go/routes/orange-line) · [Caltrain schedule](https://www.caltrain.com/schedules/pdfs)
+Use the [quote checklist](quote-checklist.md) to compare six-month totals and see the [traffic analysis](traffic-analysis.md) and [transit backup](transit-backup.md) for commute details.
